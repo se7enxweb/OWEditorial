@@ -150,3 +150,5 @@ Try to regenerate autoloads
 
 ###No state or actions are displayed
 Have you correctly setted your workflows and triggers ? Try to set manually an object state and clear view cache.
+
+**Official status:** Officially Approved for Exponential 6.
